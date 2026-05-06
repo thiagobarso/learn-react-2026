@@ -3,6 +3,6 @@ import { createRoot } from 'react-dom/client'
 import { createElement } from 'react'
 import './index.css'
 
-const reactElement = createElement("h1", null, "Hello from createElement");
+const reactElement = <h1>Hello from JSX!</h1>
 
 createRoot(document.getElementById('root')).render(reactElement)
