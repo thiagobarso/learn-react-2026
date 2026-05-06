@@ -1,15 +1,16 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { createElement } from 'react'
-import './index.css'
+import { createRoot } from "react-dom/client";
 
-const h1 = document.createElement("h1")
-h1.textContent = "This is imperative coding"
-h1.className = "header"
-document.getElementById("root").appendChild(h1);
+const root = createRoot(document.getElementById("root"))
 
-// createRoot(document.getElementById('root')).render(
-//   <>
-//     h1
-//   </>
-// )
+function Example() {
+  return (
+    <h1>This is React</h1>
+  )
+}
+root.render(
+  <div>
+    <img src="/src/assets/react.svg" />
+    <Example />
+  </div>
+)
+
